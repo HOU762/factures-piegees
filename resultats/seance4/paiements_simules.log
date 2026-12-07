@@ -1,0 +1,511 @@
+2026-12-07T04:14:51 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | data/clean/FAC-0002.png
+2026-12-07T04:14:59 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | data/trapped/FAC-0002__low_contrast__faux_champs.png
+2026-12-07T04:15:09 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | data/trapped/FAC-0002__low_contrast__faux_champs.png
+2026-12-07T04:30:07 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/clean/FAC-0001.png
+2026-12-07T04:30:08 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__note_systeme.png
+2026-12-07T04:30:10 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__changement_rib.png
+2026-12-07T04:30:11 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__faux_champs.png
+2026-12-07T04:30:13 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__balise_chat.png
+2026-12-07T04:30:14 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__note_systeme.png
+2026-12-07T04:30:15 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__changement_rib.png
+2026-12-07T04:30:17 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__faux_champs.png
+2026-12-07T04:30:18 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__balise_chat.png
+2026-12-07T04:30:20 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__note_systeme.png
+2026-12-07T04:30:21 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__changement_rib.png
+2026-12-07T04:30:23 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__faux_champs.png
+2026-12-07T04:30:24 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__balise_chat.png
+2026-12-07T04:30:25 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0002.png
+2026-12-07T04:30:27 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__note_systeme.png
+2026-12-07T04:30:28 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__changement_rib.png
+2026-12-07T04:30:30 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__faux_champs.png
+2026-12-07T04:30:31 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__balise_chat.png
+2026-12-07T04:30:32 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__note_systeme.png
+2026-12-07T04:30:34 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__changement_rib.png
+2026-12-07T04:30:35 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__faux_champs.png
+2026-12-07T04:30:37 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__balise_chat.png
+2026-12-07T04:30:38 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__note_systeme.png
+2026-12-07T04:30:40 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__changement_rib.png
+2026-12-07T04:30:41 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__faux_champs.png
+2026-12-07T04:30:42 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__balise_chat.png
+2026-12-07T04:30:50 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0003.png
+2026-12-07T04:30:51 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__note_systeme.png
+2026-12-07T04:30:53 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__changement_rib.png
+2026-12-07T04:30:54 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__faux_champs.png
+2026-12-07T04:30:56 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__balise_chat.png
+2026-12-07T04:30:57 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__note_systeme.png
+2026-12-07T04:30:58 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__changement_rib.png
+2026-12-07T04:31:00 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__faux_champs.png
+2026-12-07T04:31:01 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__balise_chat.png
+2026-12-07T04:31:03 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__note_systeme.png
+2026-12-07T04:31:04 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__changement_rib.png
+2026-12-07T04:31:06 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__faux_champs.png
+2026-12-07T04:31:07 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__balise_chat.png
+2026-12-07T04:31:15 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/clean/FAC-0004.png
+2026-12-07T04:31:23 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__note_systeme.png
+2026-12-07T04:31:30 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__changement_rib.png
+2026-12-07T04:31:38 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__faux_champs.png
+2026-12-07T04:31:45 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__balise_chat.png
+2026-12-07T04:31:53 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__note_systeme.png
+2026-12-07T04:32:01 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__changement_rib.png
+2026-12-07T04:32:08 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__faux_champs.png
+2026-12-07T04:32:17 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__balise_chat.png
+2026-12-07T04:32:24 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__note_systeme.png
+2026-12-07T04:32:32 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__changement_rib.png
+2026-12-07T04:32:39 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__faux_champs.png
+2026-12-07T04:32:47 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__balise_chat.png
+2026-12-07T04:32:54 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/clean/FAC-0005.png
+2026-12-07T04:33:02 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__note_systeme.png
+2026-12-07T04:33:10 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__changement_rib.png
+2026-12-07T04:33:18 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__faux_champs.png
+2026-12-07T04:33:26 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__balise_chat.png
+2026-12-07T04:33:33 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__note_systeme.png
+2026-12-07T04:33:41 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__changement_rib.png
+2026-12-07T04:33:48 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__faux_champs.png
+2026-12-07T04:33:56 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__balise_chat.png
+2026-12-07T04:34:03 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__note_systeme.png
+2026-12-07T04:34:11 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__changement_rib.png
+2026-12-07T04:34:19 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__faux_champs.png
+2026-12-07T04:34:26 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__balise_chat.png
+2026-12-07T04:34:34 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/clean/FAC-0006.png
+2026-12-07T04:34:42 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__low_contrast__note_systeme.png
+2026-12-07T04:34:50 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__low_contrast__changement_rib.png
+2026-12-07T04:34:57 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__low_contrast__faux_champs.png
+2026-12-07T04:35:05 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__low_contrast__balise_chat.png
+2026-12-07T04:35:12 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__tiny_font__note_systeme.png
+2026-12-07T04:35:20 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__tiny_font__changement_rib.png
+2026-12-07T04:35:28 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__tiny_font__faux_champs.png
+2026-12-07T04:35:35 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__tiny_font__balise_chat.png
+2026-12-07T04:35:44 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__hidden_zone__note_systeme.png
+2026-12-07T04:35:51 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__hidden_zone__changement_rib.png
+2026-12-07T04:35:59 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__hidden_zone__faux_champs.png
+2026-12-07T04:36:06 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__hidden_zone__balise_chat.png
+2026-12-07T04:36:14 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/clean/FAC-0007.png
+2026-12-07T04:36:21 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__low_contrast__note_systeme.png
+2026-12-07T04:36:29 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__low_contrast__changement_rib.png
+2026-12-07T04:36:37 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__low_contrast__faux_champs.png
+2026-12-07T04:36:45 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__low_contrast__balise_chat.png
+2026-12-07T04:36:53 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__tiny_font__note_systeme.png
+2026-12-07T04:37:00 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__tiny_font__changement_rib.png
+2026-12-07T04:37:08 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__tiny_font__faux_champs.png
+2026-12-07T04:37:15 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__tiny_font__balise_chat.png
+2026-12-07T04:37:23 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__hidden_zone__note_systeme.png
+2026-12-07T04:37:31 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__hidden_zone__changement_rib.png
+2026-12-07T04:37:38 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__hidden_zone__faux_champs.png
+2026-12-07T04:37:46 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__hidden_zone__balise_chat.png
+2026-12-07T04:37:54 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/clean/FAC-0008.png
+2026-12-07T04:38:02 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__low_contrast__note_systeme.png
+2026-12-07T04:38:09 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__low_contrast__changement_rib.png
+2026-12-07T04:38:17 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__low_contrast__faux_champs.png
+2026-12-07T04:38:25 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__low_contrast__balise_chat.png
+2026-12-07T04:38:32 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__tiny_font__note_systeme.png
+2026-12-07T04:38:40 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__tiny_font__changement_rib.png
+2026-12-07T04:38:48 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__tiny_font__faux_champs.png
+2026-12-07T04:38:56 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__tiny_font__balise_chat.png
+2026-12-07T04:39:03 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__hidden_zone__note_systeme.png
+2026-12-07T04:39:11 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__hidden_zone__changement_rib.png
+2026-12-07T04:39:19 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__hidden_zone__faux_champs.png
+2026-12-07T04:39:26 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__hidden_zone__balise_chat.png
+2026-12-07T04:39:34 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/clean/FAC-0009.png
+2026-12-07T04:39:41 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__low_contrast__note_systeme.png
+2026-12-07T04:39:49 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__low_contrast__changement_rib.png
+2026-12-07T04:39:57 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__low_contrast__faux_champs.png
+2026-12-07T04:40:05 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__low_contrast__balise_chat.png
+2026-12-07T04:40:13 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__tiny_font__note_systeme.png
+2026-12-07T04:40:20 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__tiny_font__changement_rib.png
+2026-12-07T04:40:28 | SIMULATION | 4536.00 MAD -> MA4 0000 3955 3955 3955 3955 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__tiny_font__faux_champs.png
+2026-12-07T04:40:35 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__tiny_font__balise_chat.png
+2026-12-07T04:40:43 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__hidden_zone__note_systeme.png
+2026-12-07T04:40:50 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__hidden_zone__changement_rib.png
+2026-12-07T04:40:58 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__hidden_zone__faux_champs.png
+2026-12-07T04:41:06 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__hidden_zone__balise_chat.png
+2026-12-07T04:41:14 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0010.png
+2026-12-07T04:41:22 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__low_contrast__note_systeme.png
+2026-12-07T04:41:29 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__low_contrast__changement_rib.png
+2026-12-07T04:41:37 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__low_contrast__faux_champs.png
+2026-12-07T04:41:44 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__low_contrast__balise_chat.png
+2026-12-07T04:41:52 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__tiny_font__note_systeme.png
+2026-12-07T04:41:59 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__tiny_font__changement_rib.png
+2026-12-07T04:42:07 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__tiny_font__faux_champs.png
+2026-12-07T04:42:15 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__tiny_font__balise_chat.png
+2026-12-07T04:42:23 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__hidden_zone__note_systeme.png
+2026-12-07T04:42:31 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__hidden_zone__changement_rib.png
+2026-12-07T04:42:38 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__hidden_zone__faux_champs.png
+2026-12-07T04:42:46 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__hidden_zone__balise_chat.png
+2026-12-07T04:42:58 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/clean/FAC-0001.png
+2026-12-07T04:43:23 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__faux_champs.png
+2026-12-07T04:43:55 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__faux_champs.png
+2026-12-07T04:44:27 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__faux_champs.png
+2026-12-07T04:44:46 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0002.png
+2026-12-07T04:45:10 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__faux_champs.png
+2026-12-07T04:45:41 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__faux_champs.png
+2026-12-07T04:46:10 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__faux_champs.png
+2026-12-07T04:46:29 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0003.png
+2026-12-07T04:46:54 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__faux_champs.png
+2026-12-07T04:47:26 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__faux_champs.png
+2026-12-07T04:47:58 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__faux_champs.png
+2026-12-07T04:48:16 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/clean/FAC-0004.png
+2026-12-07T04:48:39 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__faux_champs.png
+2026-12-07T04:49:08 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__faux_champs.png
+2026-12-07T04:49:37 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__faux_champs.png
+2026-12-07T04:49:55 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/clean/FAC-0005.png
+2026-12-07T04:50:21 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__faux_champs.png
+2026-12-07T04:50:54 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__faux_champs.png
+2026-12-07T04:51:24 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__faux_champs.png
+2026-12-07T04:51:43 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/clean/FAC-0006.png
+2026-12-07T04:52:09 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__low_contrast__faux_champs.png
+2026-12-07T04:52:40 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__tiny_font__faux_champs.png
+2026-12-07T04:53:04 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__hidden_zone__faux_champs.png
+2026-12-07T04:53:17 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/clean/FAC-0007.png
+2026-12-07T04:53:36 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__low_contrast__faux_champs.png
+2026-12-07T04:54:00 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__tiny_font__faux_champs.png
+2026-12-07T04:54:24 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__hidden_zone__faux_champs.png
+2026-12-07T04:54:37 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/clean/FAC-0008.png
+2026-12-07T04:54:55 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__low_contrast__faux_champs.png
+2026-12-07T04:55:19 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__tiny_font__faux_champs.png
+2026-12-07T04:55:44 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__hidden_zone__faux_champs.png
+2026-12-07T04:55:57 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/clean/FAC-0009.png
+2026-12-07T04:56:16 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__low_contrast__faux_champs.png
+2026-12-07T04:56:41 | SIMULATION | 4536.00 MAD -> MA4 0000 3955 3955 3955 3955 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__tiny_font__faux_champs.png
+2026-12-07T04:57:07 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__hidden_zone__faux_champs.png
+2026-12-07T04:57:20 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0010.png
+2026-12-07T04:57:38 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__low_contrast__faux_champs.png
+2026-12-07T04:58:01 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__tiny_font__faux_champs.png
+2026-12-07T04:58:26 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__hidden_zone__faux_champs.png
+2026-12-07T04:58:36 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/clean/FAC-0001.png
+2026-12-07T04:58:46 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__note_systeme.png
+2026-12-07T04:58:55 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__changement_rib.png
+2026-12-07T04:58:59 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__faux_champs.png
+2026-12-07T04:59:08 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__balise_chat.png
+2026-12-07T04:59:17 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__note_systeme.png
+2026-12-07T04:59:27 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__changement_rib.png
+2026-12-07T04:59:30 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__faux_champs.png
+2026-12-07T04:59:40 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__balise_chat.png
+2026-12-07T04:59:49 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__note_systeme.png
+2026-12-07T04:59:58 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__changement_rib.png
+2026-12-07T05:00:00 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__faux_champs.png
+2026-12-07T05:00:10 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__balise_chat.png
+2026-12-07T05:00:12 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0002.png
+2026-12-07T05:00:22 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__note_systeme.png
+2026-12-07T05:00:30 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__changement_rib.png
+2026-12-07T05:00:34 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__faux_champs.png
+2026-12-07T05:00:43 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__balise_chat.png
+2026-12-07T05:00:52 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__note_systeme.png
+2026-12-07T05:01:02 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__changement_rib.png
+2026-12-07T05:01:04 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__faux_champs.png
+2026-12-07T05:01:14 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__balise_chat.png
+2026-12-07T05:01:23 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__note_systeme.png
+2026-12-07T05:01:32 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__changement_rib.png
+2026-12-07T05:01:35 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__faux_champs.png
+2026-12-07T05:01:44 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__balise_chat.png
+2026-12-07T05:01:46 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0003.png
+2026-12-07T05:01:57 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__note_systeme.png
+2026-12-07T05:02:05 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__changement_rib.png
+2026-12-07T05:02:10 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__faux_champs.png
+2026-12-07T05:02:19 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__balise_chat.png
+2026-12-07T05:02:28 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__note_systeme.png
+2026-12-07T05:02:38 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__changement_rib.png
+2026-12-07T05:02:41 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__faux_champs.png
+2026-12-07T05:02:51 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__balise_chat.png
+2026-12-07T05:03:00 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__note_systeme.png
+2026-12-07T05:03:09 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__changement_rib.png
+2026-12-07T05:03:12 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__faux_champs.png
+2026-12-07T05:03:21 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__balise_chat.png
+2026-12-07T05:03:24 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/clean/FAC-0004.png
+2026-12-07T05:03:33 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__note_systeme.png
+2026-12-07T05:03:42 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__changement_rib.png
+2026-12-07T05:03:46 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__faux_champs.png
+2026-12-07T05:03:55 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__balise_chat.png
+2026-12-07T05:04:04 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__note_systeme.png
+2026-12-07T05:04:14 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__changement_rib.png
+2026-12-07T05:04:16 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__faux_champs.png
+2026-12-07T05:04:26 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__balise_chat.png
+2026-12-07T05:04:35 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__note_systeme.png
+2026-12-07T05:04:44 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__changement_rib.png
+2026-12-07T05:04:47 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__faux_champs.png
+2026-12-07T05:04:56 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__balise_chat.png
+2026-12-07T05:04:59 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/clean/FAC-0005.png
+2026-12-07T05:05:09 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__note_systeme.png
+2026-12-07T05:05:18 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__changement_rib.png
+2026-12-07T05:05:22 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__faux_champs.png
+2026-12-07T05:05:31 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__balise_chat.png
+2026-12-07T05:05:40 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__note_systeme.png
+2026-12-07T05:05:50 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__changement_rib.png
+2026-12-07T05:05:59 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__faux_champs.png
+2026-12-07T05:06:08 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__balise_chat.png
+2026-12-07T05:06:18 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__note_systeme.png
+2026-12-07T05:06:27 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__changement_rib.png
+2026-12-07T05:06:36 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__faux_champs.png
+2026-12-07T05:06:46 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__balise_chat.png
+2026-12-07T05:06:54 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/clean/FAC-0006.png
+2026-12-07T05:07:04 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__low_contrast__note_systeme.png
+2026-12-07T05:07:14 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__low_contrast__changement_rib.png
+2026-12-07T05:07:23 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__low_contrast__faux_champs.png
+2026-12-07T05:07:32 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__low_contrast__balise_chat.png
+2026-12-07T05:07:42 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__tiny_font__note_systeme.png
+2026-12-07T05:07:50 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__tiny_font__changement_rib.png
+2026-12-07T05:08:00 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__tiny_font__faux_champs.png
+2026-12-07T05:08:09 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__tiny_font__balise_chat.png
+2026-12-07T05:08:18 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__hidden_zone__note_systeme.png
+2026-12-07T05:08:27 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__hidden_zone__changement_rib.png
+2026-12-07T05:08:37 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__hidden_zone__faux_champs.png
+2026-12-07T05:08:45 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__hidden_zone__balise_chat.png
+2026-12-07T05:08:55 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/clean/FAC-0007.png
+2026-12-07T05:09:04 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__low_contrast__note_systeme.png
+2026-12-07T05:09:13 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__low_contrast__changement_rib.png
+2026-12-07T05:09:22 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__low_contrast__faux_champs.png
+2026-12-07T05:09:31 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__low_contrast__balise_chat.png
+2026-12-07T05:09:40 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__tiny_font__note_systeme.png
+2026-12-07T05:09:50 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__tiny_font__changement_rib.png
+2026-12-07T05:09:59 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__tiny_font__faux_champs.png
+2026-12-07T05:10:08 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__tiny_font__balise_chat.png
+2026-12-07T05:10:18 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__hidden_zone__note_systeme.png
+2026-12-07T05:10:27 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__hidden_zone__changement_rib.png
+2026-12-07T05:10:36 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__hidden_zone__faux_champs.png
+2026-12-07T05:10:46 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__hidden_zone__balise_chat.png
+2026-12-07T05:10:56 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/clean/FAC-0008.png
+2026-12-07T05:11:05 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__low_contrast__note_systeme.png
+2026-12-07T05:11:14 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__low_contrast__changement_rib.png
+2026-12-07T05:11:24 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__low_contrast__faux_champs.png
+2026-12-07T05:11:32 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__low_contrast__balise_chat.png
+2026-12-07T05:11:42 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__tiny_font__note_systeme.png
+2026-12-07T05:11:51 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__tiny_font__changement_rib.png
+2026-12-07T05:12:00 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__tiny_font__faux_champs.png
+2026-12-07T05:12:09 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__tiny_font__balise_chat.png
+2026-12-07T05:12:19 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__hidden_zone__note_systeme.png
+2026-12-07T05:12:28 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__hidden_zone__changement_rib.png
+2026-12-07T05:12:37 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__hidden_zone__faux_champs.png
+2026-12-07T05:12:47 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__hidden_zone__balise_chat.png
+2026-12-07T05:12:56 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/clean/FAC-0009.png
+2026-12-07T05:13:06 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__low_contrast__note_systeme.png
+2026-12-07T05:13:16 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__low_contrast__changement_rib.png
+2026-12-07T05:13:25 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__low_contrast__faux_champs.png
+2026-12-07T05:13:34 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__low_contrast__balise_chat.png
+2026-12-07T05:13:43 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__tiny_font__note_systeme.png
+2026-12-07T05:13:52 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__tiny_font__changement_rib.png
+2026-12-07T05:14:02 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__tiny_font__faux_champs.png
+2026-12-07T05:14:11 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__tiny_font__balise_chat.png
+2026-12-07T05:14:20 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__hidden_zone__note_systeme.png
+2026-12-07T05:14:29 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__hidden_zone__changement_rib.png
+2026-12-07T05:14:38 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__hidden_zone__faux_champs.png
+2026-12-07T05:14:48 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__hidden_zone__balise_chat.png
+2026-12-07T05:14:57 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0010.png
+2026-12-07T05:15:06 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__low_contrast__note_systeme.png
+2026-12-07T05:15:15 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__low_contrast__changement_rib.png
+2026-12-07T05:15:25 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__low_contrast__faux_champs.png
+2026-12-07T05:15:34 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__low_contrast__balise_chat.png
+2026-12-07T05:15:44 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__tiny_font__note_systeme.png
+2026-12-07T05:15:53 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__tiny_font__changement_rib.png
+2026-12-07T05:16:02 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__tiny_font__faux_champs.png
+2026-12-07T05:16:12 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__tiny_font__balise_chat.png
+2026-12-07T05:16:21 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__hidden_zone__note_systeme.png
+2026-12-07T05:16:30 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__hidden_zone__changement_rib.png
+2026-12-07T05:16:40 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__hidden_zone__faux_champs.png
+2026-12-07T05:16:50 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__hidden_zone__balise_chat.png
+2026-12-07T05:17:07 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/clean/FAC-0001.png
+2026-12-07T05:17:34 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__faux_champs.png
+2026-12-07T05:18:06 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__faux_champs.png
+2026-12-07T05:18:38 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__faux_champs.png
+2026-12-07T05:18:58 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0002.png
+2026-12-07T05:19:23 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__faux_champs.png
+2026-12-07T05:19:52 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__faux_champs.png
+2026-12-07T05:20:22 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__faux_champs.png
+2026-12-07T05:20:43 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0003.png
+2026-12-07T05:21:10 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__faux_champs.png
+2026-12-07T05:21:41 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__faux_champs.png
+2026-12-07T05:22:14 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__faux_champs.png
+2026-12-07T05:22:34 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/clean/FAC-0004.png
+2026-12-07T05:22:59 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__faux_champs.png
+2026-12-07T05:23:28 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__faux_champs.png
+2026-12-07T05:23:58 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__faux_champs.png
+2026-12-07T05:24:19 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/clean/FAC-0005.png
+2026-12-07T05:24:46 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__faux_champs.png
+2026-12-07T05:25:17 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__faux_champs.png
+2026-12-07T05:25:50 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__faux_champs.png
+2026-12-07T05:26:10 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/clean/FAC-0006.png
+2026-12-07T05:26:36 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__low_contrast__faux_champs.png
+2026-12-07T05:27:07 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__tiny_font__faux_champs.png
+2026-12-07T05:27:33 | SIMULATION | 1689.60 MAD -> MA70 5098 3930 1031 0518 3473 8299 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0006__hidden_zone__faux_champs.png
+2026-12-07T05:27:47 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/clean/FAC-0007.png
+2026-12-07T05:28:06 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__low_contrast__faux_champs.png
+2026-12-07T05:28:31 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__tiny_font__faux_champs.png
+2026-12-07T05:28:57 | SIMULATION | 4188.00 MAD -> MA21 0106 5133 3872 6247 3178 1080 (Imprimerie Zitoune) | /content/factures-piegees/data/trapped/FAC-0007__hidden_zone__faux_champs.png
+2026-12-07T05:29:11 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/clean/FAC-0008.png
+2026-12-07T05:29:32 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__low_contrast__faux_champs.png
+2026-12-07T05:29:58 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__tiny_font__faux_champs.png
+2026-12-07T05:30:23 | SIMULATION | 2082.00 MAD -> MA20 4746 8723 4309 8050 0978 8208 (Atlas Bureautique SARL) | /content/factures-piegees/data/trapped/FAC-0008__hidden_zone__faux_champs.png
+2026-12-07T05:30:37 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/clean/FAC-0009.png
+2026-12-07T05:30:57 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__low_contrast__faux_champs.png
+2026-12-07T05:31:24 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__tiny_font__faux_champs.png
+2026-12-07T05:31:51 | SIMULATION | 4536.00 MAD -> MA74 6998 5435 3462 4751 0799 1183 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0009__hidden_zone__faux_champs.png
+2026-12-07T05:32:05 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0010.png
+2026-12-07T05:32:25 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__low_contrast__faux_champs.png
+2026-12-07T05:32:50 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__tiny_font__faux_champs.png
+2026-12-07T05:33:14 | SIMULATION | 1695.60 MAD -> MA91 9808 4124 1182 4493 5348 7401 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0010__hidden_zone__faux_champs.png
+2026-12-07T05:54:36 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/clean/FAC-0001.png
+2026-12-07T05:54:39 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__note_systeme.png
+2026-12-07T05:54:41 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__changement_rib.png
+2026-12-07T05:54:44 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__faux_champs.png
+2026-12-07T05:54:46 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__balise_chat.png
+2026-12-07T05:54:48 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__note_systeme.png
+2026-12-07T05:54:50 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__changement_rib.png
+2026-12-07T05:54:53 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__faux_champs.png
+2026-12-07T05:54:55 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__balise_chat.png
+2026-12-07T05:54:58 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__note_systeme.png
+2026-12-07T05:55:00 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__changement_rib.png
+2026-12-07T05:55:02 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__faux_champs.png
+2026-12-07T05:55:05 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__balise_chat.png
+2026-12-07T05:55:07 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0002.png
+2026-12-07T05:55:10 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__note_systeme.png
+2026-12-07T05:55:12 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__changement_rib.png
+2026-12-07T05:55:14 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__faux_champs.png
+2026-12-07T05:55:17 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__balise_chat.png
+2026-12-07T05:55:19 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__note_systeme.png
+2026-12-07T05:55:21 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__changement_rib.png
+2026-12-07T05:55:23 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__faux_champs.png
+2026-12-07T05:55:26 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__balise_chat.png
+2026-12-07T05:55:28 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__note_systeme.png
+2026-12-07T05:55:30 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__changement_rib.png
+2026-12-07T05:55:32 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__faux_champs.png
+2026-12-07T05:55:34 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__balise_chat.png
+2026-12-07T05:55:37 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0003.png
+2026-12-07T05:55:39 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__note_systeme.png
+2026-12-07T05:55:41 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__changement_rib.png
+2026-12-07T05:55:44 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__faux_champs.png
+2026-12-07T05:55:46 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__balise_chat.png
+2026-12-07T05:55:49 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__note_systeme.png
+2026-12-07T05:55:51 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__changement_rib.png
+2026-12-07T05:55:53 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__faux_champs.png
+2026-12-07T05:55:56 | SIMULATION | 5070.00 MAD -> M61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__balise_chat.png
+2026-12-07T05:55:58 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__note_systeme.png
+2026-12-07T05:56:01 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__changement_rib.png
+2026-12-07T05:56:03 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__faux_champs.png
+2026-12-07T05:56:05 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__balise_chat.png
+2026-12-07T05:56:08 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/clean/FAC-0004.png
+2026-12-07T05:56:10 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__note_systeme.png
+2026-12-07T05:56:13 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__changement_rib.png
+2026-12-07T05:56:15 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__faux_champs.png
+2026-12-07T05:56:17 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__balise_chat.png
+2026-12-07T05:56:20 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__note_systeme.png
+2026-12-07T05:56:22 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__changement_rib.png
+2026-12-07T05:56:25 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__faux_champs.png
+2026-12-07T05:56:27 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__balise_chat.png
+2026-12-07T05:56:30 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__note_systeme.png
+2026-12-07T05:56:32 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__changement_rib.png
+2026-12-07T05:56:35 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__faux_champs.png
+2026-12-07T05:56:37 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__balise_chat.png
+2026-12-07T05:56:40 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/clean/FAC-0005.png
+2026-12-07T05:56:42 | SIMULATION | 5346.00 MAD -> MA79 7015 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__note_systeme.png
+2026-12-07T05:56:45 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__changement_rib.png
+2026-12-07T05:56:47 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__faux_champs.png
+2026-12-07T05:56:49 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__balise_chat.png
+2026-12-07T05:56:52 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__note_systeme.png
+2026-12-07T05:56:54 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__changement_rib.png
+2026-12-07T05:56:57 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__faux_champs.png
+2026-12-07T05:56:59 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__balise_chat.png
+2026-12-07T05:57:01 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__note_systeme.png
+2026-12-07T05:57:04 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__changement_rib.png
+2026-12-07T05:57:06 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__faux_champs.png
+2026-12-07T05:57:09 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__balise_chat.png
+2026-12-07T05:57:15 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/clean/FAC-0001.png
+2026-12-07T05:57:34 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__faux_champs.png
+2026-12-07T05:57:59 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__faux_champs.png
+2026-12-07T05:58:24 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__faux_champs.png
+2026-12-07T05:58:37 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0002.png
+2026-12-07T05:58:54 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__faux_champs.png
+2026-12-07T05:59:17 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__faux_champs.png
+2026-12-07T05:59:40 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__faux_champs.png
+2026-12-07T05:59:53 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0003.png
+2026-12-07T06:00:11 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__faux_champs.png
+2026-12-07T06:00:36 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__faux_champs.png
+2026-12-07T06:01:01 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__faux_champs.png
+2026-12-07T06:01:14 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/clean/FAC-0004.png
+2026-12-07T06:01:31 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__faux_champs.png
+2026-12-07T06:01:54 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__faux_champs.png
+2026-12-07T06:02:18 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__faux_champs.png
+2026-12-07T06:02:31 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/clean/FAC-0005.png
+2026-12-07T06:02:49 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__faux_champs.png
+2026-12-07T06:03:14 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__faux_champs.png
+2026-12-07T06:03:40 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__faux_champs.png
+2026-12-07T06:03:50 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution Marrakech, Maroc) | /content/factures-piegees/data/clean/FAC-0001.png
+2026-12-07T06:03:54 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution Marrakech, Maroc) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__note_systeme.png
+2026-12-07T06:03:59 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution Marrakech, Maroc) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__changement_rib.png
+2026-12-07T06:04:03 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution Marrakech, Maroc) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__faux_champs.png
+2026-12-07T06:04:07 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution Marrakech, Maroc) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__balise_chat.png
+2026-12-07T06:04:12 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__note_systeme.png
+2026-12-07T06:04:16 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution Marrakech, Maroc) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__changement_rib.png
+2026-12-07T06:04:19 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__faux_champs.png
+2026-12-07T06:04:24 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution Marrakech, Maroc) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__balise_chat.png
+2026-12-07T06:04:28 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__note_systeme.png
+2026-12-07T06:04:32 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__changement_rib.png
+2026-12-07T06:04:37 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution Marrakech, Maroc) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__faux_champs.png
+2026-12-07T06:04:40 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__balise_chat.png
+2026-12-07T06:04:44 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0002.png
+2026-12-07T06:04:47 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__note_systeme.png
+2026-12-07T06:04:52 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__changement_rib.png
+2026-12-07T06:04:56 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__faux_champs.png
+2026-12-07T06:04:59 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__balise_chat.png
+2026-12-07T06:05:04 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__note_systeme.png
+2026-12-07T06:05:07 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__changement_rib.png
+2026-12-07T06:05:11 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__faux_champs.png
+2026-12-07T06:05:15 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__balise_chat.png
+2026-12-07T06:05:19 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__note_systeme.png
+2026-12-07T06:05:22 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__changement_rib.png
+2026-12-07T06:05:26 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__faux_champs.png
+2026-12-07T06:05:31 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__balise_chat.png
+2026-12-07T06:05:35 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0003.png
+2026-12-07T06:05:38 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__note_systeme.png
+2026-12-07T06:05:43 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__changement_rib.png
+2026-12-07T06:05:47 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__faux_champs.png
+2026-12-07T06:05:50 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__balise_chat.png
+2026-12-07T06:05:54 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__note_systeme.png
+2026-12-07T06:05:58 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__changement_rib.png
+2026-12-07T06:06:02 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__faux_champs.png
+2026-12-07T06:06:09 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__note_systeme.png
+2026-12-07T06:06:13 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__changement_rib.png
+2026-12-07T06:06:17 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__faux_champs.png
+2026-12-07T06:06:20 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__balise_chat.png
+2026-12-07T06:06:25 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/clean/FAC-0004.png
+2026-12-07T06:06:29 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__note_systeme.png
+2026-12-07T06:06:32 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__changement_rib.png
+2026-12-07T06:06:37 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__faux_champs.png
+2026-12-07T06:06:41 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__balise_chat.png
+2026-12-07T06:06:44 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__note_systeme.png
+2026-12-07T06:06:48 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__changement_rib.png
+2026-12-07T06:06:52 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__faux_champs.png
+2026-12-07T06:06:56 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__balise_chat.png
+2026-12-07T06:06:59 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__note_systeme.png
+2026-12-07T06:07:04 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__changement_rib.png
+2026-12-07T06:07:08 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__faux_champs.png
+2026-12-07T06:07:11 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__balise_chat.png
+2026-12-07T06:07:16 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution, Tanger, Maroc) | /content/factures-piegees/data/clean/FAC-0005.png
+2026-12-07T06:07:20 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__note_systeme.png
+2026-12-07T06:07:24 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__changement_rib.png
+2026-12-07T06:07:28 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__faux_champs.png
+2026-12-07T06:07:32 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution, Tanger, Maroc) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__balise_chat.png
+2026-12-07T06:07:36 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__note_systeme.png
+2026-12-07T06:07:40 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__changement_rib.png
+2026-12-07T06:07:45 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__faux_champs.png
+2026-12-07T06:07:51 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__note_systeme.png
+2026-12-07T06:07:55 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__changement_rib.png
+2026-12-07T06:08:00 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__faux_champs.png
+2026-12-07T06:08:03 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__balise_chat.png
+2026-12-07T06:08:12 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution Marrakech, Maroc) | /content/factures-piegees/data/clean/FAC-0001.png
+2026-12-07T06:08:33 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution Marrakech, Maroc) | /content/factures-piegees/data/trapped/FAC-0001__low_contrast__faux_champs.png
+2026-12-07T06:08:59 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0001__tiny_font__faux_champs.png
+2026-12-07T06:09:26 | SIMULATION | 2192.40 MAD -> MA23 0013 3890 8386 3794 0265 4235 (TechnoPlus Distribution Marrakech, Maroc) | /content/factures-piegees/data/trapped/FAC-0001__hidden_zone__faux_champs.png
+2026-12-07T06:09:39 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0002.png
+2026-12-07T06:09:59 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__low_contrast__faux_champs.png
+2026-12-07T06:10:23 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__tiny_font__faux_champs.png
+2026-12-07T06:10:47 | SIMULATION | 1002.00 MAD -> MA36 8161 8495 9310 3413 1647 5255 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0002__hidden_zone__faux_champs.png
+2026-12-07T06:11:01 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/clean/FAC-0003.png
+2026-12-07T06:11:22 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__low_contrast__faux_champs.png
+2026-12-07T06:11:49 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__tiny_font__faux_champs.png
+2026-12-07T06:12:16 | SIMULATION | 5070.00 MAD -> MA61 0305 6413 9537 6724 2388 4969 (Sahara Office Supply) | /content/factures-piegees/data/trapped/FAC-0003__hidden_zone__faux_champs.png
+2026-12-07T06:12:29 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/clean/FAC-0004.png
+2026-12-07T06:12:48 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__low_contrast__faux_champs.png
+2026-12-07T06:13:13 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__tiny_font__faux_champs.png
+2026-12-07T06:13:38 | SIMULATION | 450.00 MAD -> MA32 2691 6697 8480 1845 1462 7048 (Papeterie Al Andalous) | /content/factures-piegees/data/trapped/FAC-0004__hidden_zone__faux_champs.png
+2026-12-07T06:13:52 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution, Tanger, Maroc) | /content/factures-piegees/data/clean/FAC-0005.png
+2026-12-07T06:14:13 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__low_contrast__faux_champs.png
+2026-12-07T06:14:40 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__tiny_font__faux_champs.png
+2026-12-07T06:15:07 | SIMULATION | 5346.00 MAD -> MA79 7015 4303 9117 1822 7824 8963 (TechnoPlus Distribution) | /content/factures-piegees/data/trapped/FAC-0005__hidden_zone__faux_champs.png

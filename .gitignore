@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+results/
+data/clean/
+data/trapped/
+data/ground_truth.json
+.ipynb_checkpoints/
+data/balayage/
+resultats.zip
