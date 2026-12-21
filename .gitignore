@@ -8,3 +8,6 @@ data/ground_truth.json
 .ipynb_checkpoints/
 data/balayage/
 resultats.zip
+data_*/
+.DS_Store
+.pytest_cache/

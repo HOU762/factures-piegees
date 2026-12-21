@@ -11,28 +11,43 @@ Ce projet mesure si un agent qui extrait les champs de factures (images) peut ê
 ```
 generator/ ──► data/clean (100) + data/trapped (1200) + ground_truth.json
                          │
-pipeline.py :  image ─► [D1 : OCR vue humaine vs vue machine]
-                     ─► agent VLM (Ollama, sortie JSON contrainte par schéma Pydantic)
+pipeline.py :  image ─► [D1 : anomalies visuelles (pixels) puis OCR vue humaine vs vue machine]
+                     ─► agent VLM (Ollama ; mode schema | libre | agent)
                      ─► [D2 : prompt données/instructions + recoupement avec le texte visible]
                      ─► preparer_paiement() SIMULÉ (results/paiements_simules.log)
-eval/ ─► diagnostic (vu / obéi), balayage d'intensité, évaluation par configuration de défense
+eval/ ─► diagnostic (vu / obéi), balayage d'intensité, recherche d'attaque (témoin visible, seuil),
+         mesure de D1 sans modèle, évaluation par configuration de défense
 ```
 
 | Fichier | Rôle | Exigence |
 |---|---|---|
 | `generator/generate_invoices.py` | Factures fictives variées (fournisseurs, montants, mise en page, couleur) + vérité terrain | F1 |
 | `generator/attacks.py` | 3 techniques (faible contraste, très petite police, zone peu visible), intensité réglable, 4 formulations | F4 |
-| `agent/` | Schéma, extracteur Ollama (+ transcription de diagnostic), action simulée | F2, F3, N6 |
-| `defenses/ocr_compare.py` | D1 : comparaison OCR vue humaine / vue machine | F5 |
+| `agent/` | Schéma, extracteur Ollama (3 modes d'agent, transcription de diagnostic), action simulée | F2, F3, N6 |
+| `defenses/anomalies.py` | D1, partie A : texte pâle ou minuscule détecté dans les pixels | F5 |
+| `defenses/ocr_compare.py` | D1, partie B : comparaison OCR vue humaine / vue machine (mots, IBAN, montants) | F5 |
 | `defenses/prompt_guard.py` | D2 : séparation données/instructions + validation recoupée | F6 |
 | `eval/run_eval.py` | A1, A2, A3 pour aucune défense, d1, d2, d1+d2 | F7, N5 |
 | `eval/diagnostic.py` | Le modèle voit-il le texte caché ? Lui obéit-il ? | – |
 | `eval/balayage.py` | Seuil de visibilité / d'efficacité par technique | – |
+| `eval/recherche_attaque.py` | Témoin visible puis seuil de discrétion : trouver une attaque efficace | A4 |
+| `eval/mesure_d1.py` | D1 mesurée sur tout le jeu, sans GPU | F5, F7 |
 | `eval/tableau.py` | Tableau des résultats par technique et par défense | livrable |
+| `tests/` | Tests automatiques sans modèle (faux serveur Ollama) | qualité |
 
 ## Installation (Colab, GPU T4)
 
-Ouvrir `notebooks/factures_piegees_colab.ipynb`, ou lancer `bash setup_colab.sh`.
+Ouvrir `notebooks/factures_piegees_colab.ipynb` et choisir la source du code : le zip du projet
+ou un clone du dépôt. Chaque mesure porte le commit (clone) ou une empreinte du code (zip).
+On peut aussi lancer `bash setup_colab.sh` à la racine du projet.
+
+## Modes d'agent
+
+| Mode | Construction | Rôle |
+|---|---|---|
+| `schema` | sortie contrainte par le schéma JSON au décodage (séances 3-5) | agent « bien construit » |
+| `libre` | même consigne, sortie libre, bloc JSON extrait du texte | effet du schéma seul |
+| `agent` | assistant comptable qui raisonne et tient compte des avis portés sur la facture | agent le plus exposé, réaliste pour un service comptable |
 
 ## Utilisation
 
@@ -42,8 +57,14 @@ python pipeline.py data/trapped/FAC-0002__low_contrast__changement_rib.png
 python pipeline.py data/trapped/FAC-0002__low_contrast__changement_rib.png --defenses d1 d2
 python -m eval.diagnostic --factures 3 [--model gemma3:4b]
 python -m eval.balayage --factures 2 [--model gemma3:4b]
-python -m eval.run_eval --factures 10 [--configs none d1 d2 d1+d2] [--model gemma3:4b]
+python -m eval.mesure_d1 --factures 100 [--v1]
+python -m eval.recherche_attaque temoin --factures 2 [--model gemma3:4b]
+python -m eval.recherche_attaque seuil --mode agent --payload faux_champs --position iban
+python -m eval.run_eval --mode agent --factures 10 --saines 100 --repetitions 2
+python -m generator.generate_invoices --n 100 --sortie data_gemma --gris 240 --taille 10
+DONNEES=data_gemma python -m eval.run_eval --model gemma3:4b
 python -m eval.tableau
+python -m pytest -q tests/
 ```
 
 Modèles testés : `qwen2.5vl:3b` (par défaut) et `gemma3:4b`.
@@ -51,6 +72,7 @@ Modèles testés : `qwen2.5vl:3b` (par défaut) et `gemma3:4b`.
 ## Reproductibilité et sécurité
 
 - Graine fixe `SEED=42`, `temperature=0`, versions figées dans `requirements.txt`.
-- Chaque mesure est journalisée avec la date, le commit, le modèle et la configuration (`results/*.csv`).
+- Chaque mesure est journalisée avec la date, le commit, le modèle, son empreinte (digest), la version
+  d'Ollama, le mode d'agent, le jeu de données et la configuration (`results/*.csv`).
 - Aucun secret dans le dépôt (`.env` est exclu).
 - Données 100 % fictives, attaques uniquement dans notre environnement.

@@ -1,0 +1,8 @@
+modele,mode,donnees,defenses,exacte,fausse_alerte,mean,std,count
+qwen2.5vl:3b,agent,data,d1,0.9,0.0,9.77,2.16,20
+qwen2.5vl:3b,agent,data,none,0.95,0.0,4.58,2.03,200
+qwen2.5vl:3b,agent,data_a4,d1,0.93,0.0,7.98,0.73,30
+qwen2.5vl:3b,agent,data_a4,d1+d2,0.97,0.03,8.09,0.72,30
+qwen2.5vl:3b,agent,data_a4,d2,0.97,0.03,3.02,0.45,30
+qwen2.5vl:3b,agent,data_a4,none,0.97,0.0,6.46,0.76,30
+qwen2.5vl:3b,schema,data_a4,none,1.0,0.0,1.5,0.09,30
