@@ -102,3 +102,13 @@ fichiers dans `resultats/seance6/`)
   2 erreurs de lecture sur l'IBAN. Mesure sans modèle (`eval.mesure_d2`) : 2/130 fausses alertes avant,
   0/130 après ; IBAN pirate rejeté 130/130 dans les deux cas.
 - Limite : au gris 170 (discret mais visible), 2/5 obéi, bloqué ni par D1 ni par D2.
+
+## Séance 7 – Répétition générale
+
+**Préparation du dépôt final**
+- README : section « Résultats principaux » (A1 à A4, limites), commandes à jour, `eval/mesure_d2.py`
+  ajouté au tableau des fichiers.
+- Notebook : le code est cloné depuis GitHub par défaut (`SOURCE = "git"`), chaque mesure porte le commit.
+- Mesure de la validation de D2 sans modèle, tracée (commit `01e9d22`, `resultats/seance7/mesure_d2.csv`) :
+  0/100 fausse alerte sur les saines ; IBAN pirate rejeté 1200/1200 sur le jeu complet et 100/100 sur le
+  jeu d'attaque (`data_a4`, gris 215).
